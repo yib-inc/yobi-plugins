@@ -1,0 +1,11 @@
+{
+  "name": "yobi",
+  "owner": { "name": "YiB Inc", "email": "support@yobi.com" },
+  "plugins": [
+    {
+      "name": "yobi",
+      "source": "./plugins/claude",
+      "description": "Read and reply to your Yobi team chat, files, forms and meetings."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "yobi": {
+      "serverUrl": "https://mcp.yib.io/mcp"
+    }
+  }
+}

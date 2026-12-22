@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.yib/yobi",
+  "title": "Yobi",
+  "description": "Read and reply to your Yobi team chat, files, forms and meetings.",
+  "version": "0.1.0",
+  "websiteUrl": "https://agents.yib.io/help/connectors",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.yib.io/mcp"
+    }
+  ]
+}
