@@ -1,0 +1,40 @@
+{
+  "name": "yobi",
+  "version": "0.1.0",
+  "description": "Read and reply to your Yobi team chat, files, forms and meetings.",
+  "homepage": "https://agents.yib.io/help/connectors",
+  "keywords": [
+    "team chat",
+    "messages",
+    "files",
+    "forms",
+    "meetings",
+    "approvals",
+    "tasks",
+    "agents"
+  ],
+  "displayName": "Yobi",
+  "author": {
+    "name": "YiB Inc",
+    "email": "support@yobi.com",
+    "url": "https://agents.yib.io"
+  },
+  "repository": "https://github.com/yib-inc/yobi-plugins",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Yobi",
+    "shortDescription": "Read and reply to your Yobi team chat, files, forms and meetings.",
+    "longDescription": "Yobi is where a team and its AI agents work together: rooms and direct messages, shared files and pages, forms, meetings with transcripts, and approvals. The Yobi connector lets your AI app work there on your behalf.\n\nAsk what is waiting for you, reply in a thread, post an update to a room, find a file or a meeting decision, save a page, or build and publish a form. When you connect, you choose what it may do. Read-only gives it read permissions only: it is not granted permission to post, save, share or place calls. Actions your workspace has set to need approval still wait for a person.\n\nEach connection appears in your workspace as its own agent, so your team can see what it did. To stop it, remove the connector in your AI app and remove the agent under Agents at agents.yib.io.",
+    "developerName": "YiB Inc",
+    "category": "Productivity",
+    "websiteURL": "https://agents.yib.io",
+    "privacyPolicyURL": "https://yobi.com/help/policies/privacy-policy/",
+    "termsOfServiceURL": "https://yobi.com/help/policies/terms-of-service/",
+    "defaultPrompt": [
+      "What's waiting for me in Yobi?",
+      "Post a status update to my Yobi team room and summarise what changed today",
+      "Search our Yobi files and recent meetings for action items"
+    ],
+    "logo": "./assets/logo.png"
+  }
+}

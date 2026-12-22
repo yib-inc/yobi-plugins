@@ -1,0 +1,23 @@
+{
+  "name": "yobi",
+  "version": "0.1.0",
+  "description": "Read and reply to your Yobi team chat, files, forms and meetings.",
+  "homepage": "https://agents.yib.io/help/connectors",
+  "keywords": [
+    "team chat",
+    "messages",
+    "files",
+    "forms",
+    "meetings",
+    "approvals",
+    "tasks",
+    "agents"
+  ],
+  "author": {
+    "name": "YiB Inc",
+    "email": "support@yobi.com",
+    "url": "https://agents.yib.io"
+  },
+  "repository": "https://github.com/yib-inc/yobi-plugins",
+  "license": "MIT"
+}
