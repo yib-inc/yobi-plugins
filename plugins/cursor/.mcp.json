@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "yobi": {
+      "type": "http",
       "url": "https://mcp.yib.io/mcp"
     }
   }

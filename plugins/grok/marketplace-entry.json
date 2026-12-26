@@ -1,10 +1,27 @@
 {
   "name": "yobi",
-  "description": "Read and reply to your Yobi team chat, files, forms and meetings.",
+  "description": "Official Yobi workspace integration (hosted MCP server + skill). Check waiting messages, reply in threads, post to rooms, search and save files, run forms, and read meeting recaps. Sign in with OAuth 2.1; no API key needed.",
+  "category": "productivity",
   "source": {
-    "type": "git",
-    "url": "https://github.com/yib-inc/yobi-plugins"
+    "source": "url",
+    "url": "https://github.com/yib-inc/yobi-plugins.git",
+    "sha": "REPLACE_WITH_40_CHAR_COMMIT_SHA_ON_MAIN",
+    "path": "plugins/grok"
   },
   "homepage": "https://agents.yib.io/help/connectors",
-  "category": "productivity"
+  "keywords": [
+    "yobi",
+    "yobi mcp",
+    "yobi chat",
+    "yobi meetings",
+    "yobi tasks",
+    "yobi files",
+    "yobi forms"
+  ],
+  "domains": [
+    "agents.yib.io",
+    "mcp.yib.io",
+    "yobi.com",
+    "forms.yib.io"
+  ]
 }
