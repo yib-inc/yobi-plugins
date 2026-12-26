@@ -1,6 +1,6 @@
 ---
 name: yobi
-description: Work in the person's Yobi workspace (team chat, files, forms, meetings, approvals) through the hosted Yobi MCP connector.
+description: Work in your Yobi workspace (team chat, files, forms, meetings, approvals) via the hosted Yobi MCP server.
 ---
 
 # Using Yobi
