@@ -1,17 +1,16 @@
 {
   "name": "yobi",
-  "version": "0.1.0",
-  "description": "Read and reply to your Yobi team chat, files, forms and meetings.",
+  "version": "0.2.0",
+  "description": "Connect to your Yobi workspace via the hosted Yobi MCP server at mcp.yib.io. Check waiting messages, reply in threads, post to rooms, search and save files, manage forms, and read meeting recaps.",
   "homepage": "https://agents.yib.io/help/connectors",
   "keywords": [
-    "team chat",
-    "messages",
-    "files",
-    "forms",
-    "meetings",
-    "approvals",
-    "tasks",
-    "agents"
+    "yobi",
+    "yobi mcp",
+    "yobi chat",
+    "yobi meetings",
+    "yobi tasks",
+    "yobi files",
+    "yobi forms"
   ],
   "displayName": "Yobi",
   "author": {

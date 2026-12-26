@@ -1,0 +1,23 @@
+{
+  "name": "yobi",
+  "version": "0.2.0",
+  "description": "Connect Grok Build to your Yobi workspace via the hosted Yobi MCP server at mcp.yib.io. Check waiting messages, reply in threads, post to rooms, search and save files, manage forms, and read meeting recaps. Sign in with OAuth 2.1 on first connect.",
+  "author": {
+    "name": "YiB Inc",
+    "email": "support@yobi.com",
+    "url": "https://agents.yib.io"
+  },
+  "homepage": "https://agents.yib.io/help/connectors",
+  "repository": "https://github.com/yib-inc/yobi-plugins",
+  "license": "MIT",
+  "keywords": [
+    "yobi",
+    "yobi mcp",
+    "yobi chat",
+    "yobi meetings",
+    "yobi tasks",
+    "yobi files",
+    "yobi forms"
+  ],
+  "logo": "assets/logo.svg"
+}
